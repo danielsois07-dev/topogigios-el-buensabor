@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topógigio Gratis</title>
+
+    <link rel="stylesheet" href="../CSS/styleRegalo.css">
+</head>
+<body>
+
+<header>
+    <h1>🎁 ELIGE TU TOPÓGIGIO GRATIS</h1>
+    <p>Promoción 2x1 Chocolate</p>
+</header>
+
+<section class="banner">
+    <h2>Selecciona tu sabor gratis</h2>
+</section>
+
+<section class="productos">
+
+    <div class="card">
+        <img src="../IMG/Chocolate.jpg" alt="Chocolate">
+
+        <h3>Chocolate</h3>
+
+        <button onclick="agregar('2x1 Chocolate + Chocolate Gratis',15)">
+            Elegir
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="../IMG/Cacahuate.jpg" alt="Cacahuate">
+
+        <h3>Cacahuate</h3>
+
+        <button onclick="agregar('2x1 Chocolate + Cacahuate Gratis',15)">
+            Elegir
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="../IMG/Oreo.jpg" alt="Oreo">
+
+        <h3>Oreo</h3>
+
+        <button onclick="agregar('2x1 Chocolate + Oreo Gratis',15)">
+            Elegir
+        </button>
+    </div>
+
+    <div class="card">
+        <img src="../IMG/TMora.jpg" alt="Mango">
+
+        <h3>Mora</h3>
+
+        <button onclick="agregar('2x1 Chocolate + Mora Gratis',15)">
+            Elegir
+        </button>
+    </div>
+
+</section>
+
+<div class="volver">
+    <a href="promociones.html">
+        ⬅ Volver a Promociones
+    </a>
+</div>
+
+<footer>
+    <p>&copy; 2026 Topógigios El Buen Sabor</p>
+</footer>
+
+<script>
+
+function agregar(producto, precio){
+
+    localStorage.setItem(
+        "producto",
+        producto
+    );
+
+    localStorage.setItem(
+        "precio",
+        precio
+    );
+
+    window.location.href =
+    "carrito.html";
+
+}
+
+</script>
+<script>
+function comprarOreo(){
+
+    let precio =
+    document.querySelector(".precio").innerText;
+
+    localStorage.setItem(
+        "producto",
+        "Promo Oreo"
+    );
+
+    localStorage.setItem(
+        "precio",
+        precio
+    );
+
+    window.location.href =
+    "carrito.html";
+}
+</script>
+
+</body>
+</html>

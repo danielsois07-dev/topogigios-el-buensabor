@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pago</title>
+
+    <link rel="stylesheet" href="../CSS/stylepago.css">
+</head>
+<body>
+
+<header>
+    <h1>💳 PAGO</h1>
+    <p>Completa la información de pago</p>
+</header>
+
+<section style="text-align:center; margin-top:20px;">
+
+    <h2>
+        Total a pagar:
+        <span id="totalPago" style="color:green;">
+            L 0
+        </span>
+    </h2>
+
+</section>
+
+<section class="formulario">
+
+    <form>
+
+        <label>Nombre Completo</label>
+        <input type="text" placeholder="Ingresa tu nombre">
+
+        <label>Número de Tarjeta</label>
+        <input type="text" placeholder="1234 5678 9012 3456">
+
+        <label>Fecha de Vencimiento</label>
+        <input type="month">
+
+        <label>CVV</label>
+        <input type="password" maxlength="3">
+
+        <a href="gracias.html">
+            <button type="button">
+                Pagar Ahora
+            </button>
+        </a>
+
+    </form>
+
+</section>
+
+<div class="volver">
+    <a href="carrito.html">
+        ⬅ Volver al Carrito
+    </a>
+</div>
+
+<footer>
+    <p>&copy; 2026 Topógigios El Buen Sabor</p>
+</footer>
+
+<script>
+
+document.getElementById("totalPago").innerHTML =
+"L " + (localStorage.getItem("precio") || "0");
+
+</script>
+
+</body>
+</html>

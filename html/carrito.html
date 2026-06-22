@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+
+    <link rel="stylesheet" href="../CSS/stylecarrito.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 CARRITO DE COMPRAS</h1>
+    <p>Revisa tus productos antes de pagar</p>
+</header>
+
+<section class="banner">
+    <h2>Productos Seleccionados</h2>
+</section>
+
+<section class="carrito">
+
+    <div class="card">
+        <h3 id="producto">Producto</h3>
+
+        <p>Cantidad: 1</p>
+
+        <p class="precio" id="precio">
+            L 0
+        </p>
+    </div>
+
+</section>
+
+<section class="total">
+
+    <h2>
+        Total:
+        <span id="totalPagar">L 0</span>
+    </h2>
+
+    <a href="pago.html">
+        <button>
+            💳 Proceder al Pago
+        </button>
+    </a>
+
+</section>
+
+<div class="volver">
+    <a href="promociones.html">
+        ⬅ Volver a Promociones
+    </a>
+  
+</div>
+<div class="volver1">
+    <a href="regalo.html">
+       ⬅ Volver a carrito
+    </a>
+</div>
+
+<footer>
+    <p>&copy; 2026 Topógigios El Buen Sabor</p>
+</footer>
+
+<script>
+
+document.getElementById("producto").innerHTML =
+localStorage.getItem("producto") || "Sin producto";
+
+document.getElementById("precio").innerHTML =
+"L " + (localStorage.getItem("precio") || "0");
+
+document.getElementById("totalPagar").innerHTML =
+"L " + (localStorage.getItem("precio") || "0");
+
+</script>
+
+</body>
+</html>
